@@ -1,0 +1,32 @@
+[
+    {
+        "category": "Bicycle",
+        "barcode": "111",
+        "product_name": "chain",
+        "price": "300",
+        "quantity": "45",
+        "actual_quantity": "32",
+        "datetime": "2025-09-16 20:27:00",
+        "remaining_stock": 31
+    },
+    {
+        "category": "Bicycle",
+        "barcode": "111",
+        "product_name": "chain",
+        "price": "300",
+        "quantity": "45",
+        "actual_quantity": "31",
+        "datetime": "2025-09-16 20:29:35",
+        "remaining_stock": 30
+    },
+    {
+        "category": "Tricycle",
+        "barcode": "333",
+        "product_name": "bulb",
+        "price": "100",
+        "quantity": "20",
+        "actual_quantity": "12",
+        "datetime": "2025-09-16 20:32:12",
+        "remaining_stock": 11
+    }
+]

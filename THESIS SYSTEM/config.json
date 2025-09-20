@@ -1,0 +1,161 @@
+{
+  "window_title": "Cycle Parts Inventory System",
+  "database": {
+    "filename": "data.db"
+  },
+  "pos_history_file": "pos_history.json",
+  "initial_categories": ["Bicycle", "Motorcycle", "Tricycle"],
+  "colors": {
+    "background": "#f9f9f9",
+    "primary": "#2980b9",
+    "secondary": "#3498db",
+    "accent": "#e67e22",
+    "text": "#2c3e50",
+    "exit_button_bg": "#c0392b",
+    "exit_button_active_bg": "#e74c3c",
+    "login_button_bg": "#27ae60",
+    "login_button_fg": "white",
+    "login_exit_button_bg": "#c0392b",
+    "login_exit_button_fg": "white",
+    "save_button_bg": "#e67e22",
+    "save_button_fg": "white",
+    "cancel_button_bg": "gray",
+    "cancel_button_fg": "white"
+  },
+  "fonts": {
+    "header": ["Arial", 32, "bold"],
+    "normal": ["Arial", 20],
+    "company_name": ["Helvetica Neue", 72, "bold"],
+    "company_tagline": ["Arial", 26, "italic"],
+    "login_header": ["Arial", 36, "bold"],
+    "entry": ["Arial", 24],
+    "sidebar_button": ["Arial", 20, "bold"],
+    "main_menu_button": ["Arial", 20, "bold"],
+    "form_button": ["Arial", 18, "bold"]
+  },
+  "logo": {
+    "file": "LOGO.png",
+    "size": [150, 150],
+    "padding_bottom": 60
+  },
+  "company": {
+    "name": "Christopher Cycle Parts",
+    "tagline": "Quality. Performance. Reliability.",
+    "name_color": "white",
+    "tagline_color": "#ecf0f1",
+    "spacing_after_logo": 40
+  },
+  "main_menu": {
+    "title": "Main Menu - Cycle Parts Inventory",
+    "header_text": "Welcome to Cycle Parts Inventory System",
+    "header_font": ["Arial", 24, "bold"],
+    "button": {
+      "width": 25,
+      "height": 4,
+      "font": ["Arial", 20, "bold"]
+    },
+    "buttons": {
+      "manage_inventory": "Inventory Management",
+      "pos": "Point of Sale (POS)",
+      "list_inventory": "List of Inventory",
+      "logout": "Logout",
+      "exit": "Exit"
+    }
+  },
+  "dashboard": {
+    "back_button_text": "Back to Main Menu",
+    "back_button": {
+      "font": ["Arial", 23, "bold"],
+      "bg": "#c0392b",
+      "fg": "white",
+      "position": { "relx": 0.01, "rely": 0.98, "anchor": "sw" }
+    },
+    "sidebar_buttons": {
+      "manage_inventory": "Inventory Management",
+      "pos": "POS",
+      "list_inventory": "List Inventory"
+    }
+  },
+  "pages": {
+    "manage_inventory": {
+      "header": "",
+      "form_title": "Add / Update Inventory Item",
+      "form_labels": ["Category", "Barcode", "Product Name", "Price", "Quantity"],
+      "category_label": "Category",
+      "product_name_label": "Product Name",
+      "price_label": "Price",
+      "quantity_label": "Quantity",
+      "add_category_button_text": "Add Category",
+      "remove_category_button_text": "Remove Category",
+      "save_button_text": "Save Item",
+      "cancel_button_text": "Cancel",
+      "edit_button_text": "Edit",
+      "remove_button_text": "Remove",
+      "table_title": "Current Inventory",
+      "search_label": "Search:",
+      "filter_category_label": "Filter Category:"
+    },
+    "list_inventory": {
+      "header": "",
+      "folder_button_style": {
+        "bg": "#2980b9",
+        "fg": "white",
+        "font": ["Arial", 12],
+        "bd": 0,
+        "activebackground": "#3498db",
+        "activeforeground": "white"
+      }
+    },
+    "pos": {
+      "header": "",
+      "scan_barcode_label": "Scan or Enter Barcode:",
+      "qty_label": "Quantity to reduce per scan:"
+    }
+  },
+  "categories": {
+    "add_title": "Add New Category",
+    "add_prompt": "Enter the name of the new category:",
+    "remove_confirm_title": "Remove Category Confirmation",
+    "remove_confirm_msg": "Are you sure you want to remove category",
+    "duplicate_msg_prefix": "Category",
+    "duplicate_msg_suffix": "already exists!"
+  },
+  "messages": {
+    "missing_info_title": "Missing Information",
+    "barcode_empty": "Barcode cannot be empty.",
+    "fill_all_fields": "Please fill in all the fields.",
+    "invalid_input_title": "Invalid Input",
+    "empty_category": "Category name cannot be empty.",
+    "duplicate_title": "Duplicate Entry",
+    "no_categories_title": "No Categories",
+    "no_categories_msg": "There are no categories to remove.",
+    "not_found_title": "Not Found",
+    "not_found_msg": "Category not found.",
+    "barcode_not_found": "Barcode not found in inventory.",
+    "not_enough_stock_title": "Stock Error",
+    "not_enough_stock_msg": "Not enough stock available.",
+    "login": {
+      "title": "Login - Cycle Parts Inventory System",
+      "header_text": "Please Login",
+      "username_label": "Username:",
+      "password_label": "Password:",
+      "login_button_text": "Login",
+      "exit_button_text": "Exit",
+      "empty_fields_warning": "Please enter both username and password.",
+      "user_not_found": "User not found.",
+      "incorrect_password": "Incorrect password."
+    }
+  },
+  "whats_new": {
+    "version": "1.2.0",
+    "release_date": "2025-08-31",
+    "updates": [
+      "Added centered company logo, name, and tagline in the dashboard header.",
+      "Improved dashboard content alignment and visibility.",
+      "Updated fonts for normal display sizes on logo and branding.",
+      "Fixed sidebar and back button display issues.",
+      "Optimized POS scan history and inventory reduction logic.",
+      "Added hard-coded What's New section in config.json for reference."
+    ]
+  }
+}
